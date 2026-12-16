@@ -11,8 +11,6 @@ A reusable timetable generator for training centers. Enter courses, trainers and
 
 **▶ Open the tool:** https://dalyasg.github.io/timeweaver/
 
-![Preview](preview.jpg)
-
 ## Features
 - Color-coded trainers and a printable layout (A4 / PDF)
 - CSV export (UTF-8 with BOM, so Arabic opens correctly in Excel)
@@ -21,6 +19,14 @@ A reusable timetable generator for training centers. Enter courses, trainers and
 
 ## How the solver works
 Courses with the most sessions are placed first (most-constrained first). For each session the solver tries days not yet used by that course, least-loaded days first, then the first free slot and room.
+
+## Project structure
+```
+index.html      markup
+css/style.css   styles (brand palette, RTL/LTR layout)
+js/i18n.js      Arabic/English interface switch
+js/app.js       application logic
+```
 
 ---
 Built by **Dalia Alotibi**, who manages real diploma training schedules and wanted a faster first draft.

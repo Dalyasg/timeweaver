@@ -9,55 +9,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20aria-hidden%3D%22true%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20200%20200%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22rg%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23f3d0c1%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c98a74%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22bg%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%235b3270%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%232e1739%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22200%22%20height%3D%22200%22%20rx%3D%2246%22%20fill%3D%22url%28%23bg%29%22/%3E%3Cpath%20d%3D%22M70%2050%20Q128%2074%20128%20126%20H58%22%20fill%3D%22none%22%20stroke%3D%22url%28%23rg%29%22%20stroke-width%3D%2217%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Ccircle%20cx%3D%2270%22%20cy%3D%2250%22%20r%3D%2212%22%20fill%3D%22%23f3d0c1%22/%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%22112%22%20r%3D%225%22%20fill%3D%22%23d9a38e%22%20opacity%3D%22.55%22/%3E%3Ccircle%20cx%3D%22157%22%20cy%3D%2288%22%20r%3D%226.5%22%20fill%3D%22%23d9a38e%22%20opacity%3D%22.8%22/%3E%3Ccircle%20cx%3D%22162%22%20cy%3D%2262%22%20r%3D%228.5%22%20fill%3D%22%23f3d0c1%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{--ink:#f7ecf9;--mute:#c9b5d3;--plum:#5b3270;--deep:#1e0f27;--deep2:#2e1739;--rose:#f3d0c1;--copper:#c98a74;--ok:#7fd8b0;--bad:#ff8a8a;--warn:#ffd27f;--card:rgba(255,255,255,.06);--line:rgba(243,208,193,.18);--r:18px}
-*{box-sizing:border-box;margin:0;padding:0}
-html,body{min-height:100%}
-body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;color:var(--ink);background:radial-gradient(1200px 600px at 85% -10%,#4a2560 0%,transparent 60%),radial-gradient(900px 500px at -10% 110%,#3a1d48 0%,transparent 55%),var(--deep);line-height:1.6}
-a{color:var(--rose)}
-button,input,select,textarea{font:inherit;color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:20px}
-header.brand{display:flex;align-items:center;gap:14px;padding:14px 20px;border-bottom:1px solid var(--line);backdrop-filter:blur(8px);position:sticky;top:0;z-index:20;background:rgba(30,15,39,.72)}
-header.brand svg{width:42px;height:42px;flex:none}
-header.brand .who{line-height:1.2}
-header.brand .who b{display:block;font-size:15px}
-header.brand .who small{color:var(--copper);letter-spacing:1.5px;font-size:11px;font-weight:600}
-header.brand .sp{flex:1}
-.pill{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 14px;cursor:pointer;font-size:13px;font-weight:600;transition:.2s}
-.pill:hover{border-color:var(--rose);background:rgba(243,208,193,.12)}
-.btn{border:0;border-radius:12px;padding:11px 18px;font-weight:700;cursor:pointer;background:linear-gradient(135deg,var(--rose),var(--copper));color:#2e1739;transition:transform .15s,box-shadow .15s}
-.btn:hover{transform:translateY(-1px);box-shadow:0 8px 24px rgba(201,138,116,.35)}
-.btn.ghost{background:transparent;color:var(--rose);border:1px solid var(--line)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
-h1.title{font-size:clamp(26px,4vw,40px);line-height:1.2;margin:26px 0 6px;background:linear-gradient(90deg,var(--rose),#fff,var(--copper));-webkit-background-clip:text;background-clip:text;color:transparent}
-p.lead{color:var(--mute);margin-bottom:22px;max-width:680px}
-input,select,textarea{background:rgba(0,0,0,.25);border:1px solid var(--line);border-radius:10px;padding:9px 12px;width:100%}
-input:focus,select:focus,textarea:focus{outline:2px solid var(--copper);outline-offset:1px}
-label{font-size:13px;color:var(--mute);display:block;margin-bottom:4px}
-.grid{display:grid;gap:14px}
-footer.brand{text-align:center;color:var(--mute);font-size:12px;padding:30px 0 40px}
-footer.brand a{text-decoration:none}
-.fade{animation:fade .35s ease}
-@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-[hidden]{display:none!important}
-.cols{display:grid;grid-template-columns:360px 1fr;gap:18px;align-items:start}
-@media(max-width:900px){.cols{grid-template-columns:1fr}}
-.row{display:grid;grid-template-columns:1.3fr 1fr .6fr 28px;gap:6px;margin-bottom:6px}
-.row button{background:none;border:0;color:var(--bad);cursor:pointer;font-size:18px}
-.mini{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
-.tt{width:100%;border-collapse:separate;border-spacing:4px;font-size:12.5px}
-.tt th{color:var(--mute);font-weight:600;padding:6px}
-.tt td{background:rgba(255,255,255,.03);border-radius:10px;vertical-align:top;height:58px;padding:4px;min-width:92px}
-.ev{border-radius:8px;padding:5px 7px;margin-bottom:3px;color:#1e0f27;font-weight:600;line-height:1.35}
-.ev small{display:block;font-weight:500;opacity:.75}
-.warn{color:var(--warn);font-size:13px;margin-top:8px}
-.ok2{color:var(--ok);font-size:13px;margin-top:8px}
-.acts{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
-.legend{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
-.legend span{font-size:12px;padding:3px 9px;border-radius:99px;color:#1e0f27;font-weight:600}
-@media print{header.brand,footer.brand,.no-print,.lead,h1.title{display:none!important}body{background:#fff;color:#000}.card{border:0;background:#fff}.tt td{background:#f4eef6}}
-
-</style>
+<link rel="stylesheet" href="css/style.css">
 
 </head>
 <body>
@@ -104,65 +56,7 @@ footer.brand a{text-decoration:none}
 
 </main>
 <footer class="brand">© <span id="yr"></span> <a href="https://github.com/Dalyasg">Dalia Alotibi</a> · <a href="https://dalia-alotibi.netlify.app" data-t="_site"></a></footer>
-<script>
-/* ---------- tiny i18n core (shared) ---------- */
-const T={_name:["Dalia Alotibi","داليا العتيبي"],_site:["Website","الموقع"],
-h1:["TimeWeaver","حائك الجداول"],
-lead:["List the courses, trainers and weekly sessions. The builder places every session so that no trainer or room is double-booked, spreads each course across the week, and color-codes trainers.","أدخل المقررات والمدربين وعدد الجلسات أسبوعياً. يوزع المنشئ الجلسات بحيث لا يتعارض مدرب أو قاعة، ويوزع كل مقرر على أيام الأسبوع، ويلوّن كل مدرب بلون."],
-courses:["Courses","المقررات"],c:["Course","المقرر"],tr:["Trainer","المدرب"],n:["/week","أسبوعياً"],add:["+ Add course","+ إضافة مقرر"],
-rooms:["Rooms (comma separated)","القاعات (افصل بفاصلة)"],slots:["Time slots","الفترات"],days:["Working days","أيام العمل"],
-go:["Build schedule","أنشئ الجدول"],demo:["Demo data","بيانات تجريبية"],print:["Print","طباعة"],
-d0:["Sun","الأحد"],d1:["Mon","الاثنين"],d2:["Tue","الثلاثاء"],d3:["Wed","الأربعاء"],d4:["Thu","الخميس"],
-unplaced:["⚠ Could not place: ","⚠ تعذّر جدولة: "],all:["✓ All sessions placed with zero conflicts.","✓ تمت جدولة كل الجلسات بدون أي تعارض."],
-time:["Time","الوقت"],
-};
-let LANG=(()=>{try{return localStorage.getItem("da-lang")||"ar"}catch(e){return "ar"}})();
-const t=k=>(T[k]||[k,k])[LANG==="ar"?1:0];
-function applyLang(){document.documentElement.lang=LANG;document.documentElement.dir=LANG==="ar"?"rtl":"ltr";
-document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.dataset.t));
-document.querySelectorAll("[data-ph]").forEach(e=>e.placeholder=t(e.dataset.ph));
-document.getElementById("langBtn").textContent=LANG==="ar"?"EN":"عربي";
-try{localStorage.setItem("da-lang",LANG)}catch(e){}
-if(typeof onLang==="function")onLang();}
-document.getElementById("langBtn").onclick=()=>{LANG=LANG==="ar"?"en":"ar";applyLang()};
-document.getElementById("yr").textContent=new Date().getFullYear();
-</script>
-<script>
-const $=id=>document.getElementById(id);const COLORS=["#f3d0c1","#b9e4d3","#d7c6f2","#ffe0a3","#bcd7f5","#f5c2d6","#cfe8a9","#f2c7a5"];
-let courses=[],days=[true,true,true,true,true],result=null;
-const DEMO=[["Networking Basics","Dalia",3],["Cybersecurity Awareness","Noura",2],["Python 101","Dalia",2],["Power BI","Sara",2],["AI Skills","Dalia",1],["Office Pro","Noura",3]];
-function rows(){$("rows").innerHTML=courses.map((c,i)=>`<div class="row"><input value="${c[0]}" data-i="${i}" data-k="0"><input value="${c[1]}" data-i="${i}" data-k="1"><input type="number" min="1" max="5" value="${c[2]}" data-i="${i}" data-k="2"><button data-del="${i}">×</button></div>`).join("");
- $("rows").querySelectorAll("input").forEach(e=>e.oninput=()=>{courses[e.dataset.i][e.dataset.k]=e.dataset.k==="2"?+e.value:e.value});
- $("rows").querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>{courses.splice(b.dataset.del,1);rows()});}
-function dayPills(){$("days").innerHTML=days.map((on,i)=>`<button class="pill ${on?"on":""}" data-d="${i}" style="${on?"background:linear-gradient(135deg,var(--rose),var(--copper));color:#2e1739":""}">${t("d"+i)}</button>`).join("");
- $("days").querySelectorAll("[data-d]").forEach(b=>b.onclick=()=>{days[b.dataset.d]=!days[b.dataset.d];dayPills()});}
-const list=id=>$(id).value.split(",").map(s=>s.trim()).filter(Boolean);
-/* Greedy solver: most-constrained course first; spread sessions over different days; least-loaded day first */
-function solve(){const D=days.map((on,i)=>on?i:-1).filter(i=>i>=0),R=list("rooms"),S=list("slots");
- const grid={},busyT={},load={},unplaced=[];D.forEach(d=>load[d]=0);
- const trainers=[...new Set(courses.map(c=>c[1]))];
- const jobs=courses.map((c,i)=>({i,name:c[0],tr:c[1],n:Math.max(1,+c[2]||1)})).sort((a,b)=>b.n-a.n);
- for(const j of jobs){const usedDays=new Set();
-  for(let k=0;k<j.n;k++){let placed=false;
-   const order=[...D].sort((a,b)=>(usedDays.has(a)-usedDays.has(b))||(load[a]-load[b]));
-   for(const d of order){for(const s of S){if(busyT[`${j.tr}|${d}|${s}`])continue;const r=R.find(r=>!grid[`${d}|${s}|${r}`]);if(!r)continue;
-     grid[`${d}|${s}|${r}`]=j;busyT[`${j.tr}|${d}|${s}`]=1;usedDays.add(d);load[d]++;placed=true;break}
-    if(placed)break}
-   if(!placed)unplaced.push(j.name)}}
- result={D,R,S,grid,unplaced,trainers};draw();}
-function draw(){if(!result)return;const{D,R,S,grid,unplaced,trainers}=result;const col=tr=>COLORS[trainers.indexOf(tr)%COLORS.length];
- $("tt").innerHTML=`<tr><th>${t("time")}</th>${D.map(d=>`<th>${t("d"+d)}</th>`).join("")}</tr>`+S.map(s=>`<tr><th>${s}</th>${D.map(d=>`<td>${R.map(r=>{const j=grid[`${d}|${s}|${r}`];return j?`<div class="ev" style="background:${col(j.tr)}">${j.name}<small>${j.tr} · ${r}</small></div>`:""}).join("")}</td>`).join("")}</tr>`).join("");
- $("msg").innerHTML=unplaced.length?`<div class="warn">${t("unplaced")}${[...new Set(unplaced)].join("، ")}</div>`:`<div class="ok2">${t("all")}</div>`;
- $("leg").innerHTML=trainers.map(tr=>`<span style="background:${col(tr)}">${tr}</span>`).join("");}
-function csv(){if(!result)return;const{D,R,S,grid}=result;const L=[["Day","Time","Room","Course","Trainer"]];
- D.forEach(d=>S.forEach(s=>R.forEach(r=>{const j=grid[`${d}|${s}|${r}`];if(j)L.push([t("d"+d),s,r,j.name,j.tr])})));
- const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["﻿"+L.map(r=>r.map(v=>`"${String(v).replace(/"/g,'""')}"`).join(",")).join("\n")],{type:"text/csv"}));a.download="schedule.csv";a.click();}
-$("add").onclick=()=>{courses.push(["","",1]);rows()};$("go").onclick=solve;$("demo").onclick=()=>{courses=DEMO.map(r=>[...r]);rows();solve()};
-$("csv").onclick=csv;$("print").onclick=()=>window.print();
-function onLang(){dayPills();draw()}
-courses=DEMO.map(r=>[...r]);rows();solve();
-
-</script>
-<script>applyLang();</script>
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
 </body>
 </html>
